@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.data/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+# Real doctor reference images are licensed/likeness assets - keep them out of git.
+assets/doctor/reference.*
+assets/doctor/reference-*
