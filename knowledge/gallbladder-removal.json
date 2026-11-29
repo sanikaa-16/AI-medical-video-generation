@@ -1,0 +1,251 @@
+{
+  "slug": "gallbladder-removal",
+  "version": "sample-0.1.0",
+  "review": {
+    "status": "sample_unreviewed",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "notice": "SAMPLE EDUCATIONAL CONTENT for demonstration only. Not reviewed or approved by a clinician, and the Hindi and Kannada text has not been reviewed by a qualified translator. Do not use with real patients."
+  },
+  "procedureName": {
+    "en": "Gallbladder Removal",
+    "hi": "पित्ताशय निकालना",
+    "kn": "ಪಿತ್ತಕೋಶ ತೆಗೆಯುವಿಕೆ"
+  },
+  "greeting": {
+    "standard": {
+      "en": "Hi {{PATIENT_NAME}}! Preparing for gallbladder removal can feel overwhelming, but let's walk through what to expect.",
+      "hi": "नमस्ते {{PATIENT_NAME}}! पित्ताशय निकालने की सर्जरी की तैयारी में घबराहट स्वाभाविक है। आइए समझें कि आगे क्या होगा।",
+      "kn": "ನಮಸ್ಕಾರ {{PATIENT_NAME}}! ಪಿತ್ತಕೋಶದ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗೆ ಸಿದ್ಧರಾಗುವಾಗ ಆತಂಕ ಸಹಜ. ಮುಂದೆ ಏನಾಗುತ್ತದೆ ಎಂದು ತಿಳಿಯೋಣ."
+    },
+    "short": {
+      "en": "Hi {{PATIENT_NAME}}! Preparing for gallbladder removal can feel overwhelming, but let's walk through what to expect.",
+      "hi": "नमस्ते {{PATIENT_NAME}}! पित्ताशय निकालने की सर्जरी की तैयारी में घबराहट स्वाभाविक है। आइए समझें कि आगे क्या होगा।",
+      "kn": "ನಮಸ್ಕಾರ {{PATIENT_NAME}}! ಪಿತ್ತಕೋಶದ ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗೆ ಸಿದ್ಧರಾಗುವಾಗ ಆತಂಕ ಸಹಜ. ಮುಂದೆ ಏನಾಗುತ್ತದೆ ಎಂದು ತಿಳಿಯೋಣ."
+    }
+  },
+  "closing": {
+    "standard": {
+      "en": "Bring any questions to your care team. We are here to help.",
+      "hi": "कोई सवाल हो, तो देखभाल टीम से पूछें।",
+      "kn": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಆರೈಕೆ ತಂಡಕ್ಕೆ ಕೇಳಿ. ನಾವು ಸಹಾಯ ಮಾಡುತ್ತೇವೆ."
+    },
+    "short": {
+      "en": "Please bring any questions to your care team.",
+      "hi": "कोई भी सवाल हो, तो अपनी देखभाल टीम से पूछें।",
+      "kn": "ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಆರೈಕೆ ತಂಡಕ್ಕೆ ಕೇಳಿ. ನಾವು ಸಹಾಯ ಮಾಡುತ್ತೇವೆ."
+    }
+  },
+  "sections": [
+    {
+      "id": "introduction",
+      "title": {
+        "en": "About the surgery",
+        "hi": "सर्जरी के बारे में",
+        "kn": "ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಯ ಬಗ್ಗೆ"
+      },
+      "approvedPoints": [
+        "Gallbladder removal is an operation to take out the gallbladder.",
+        "The gallbladder is a small organ that stores bile, a fluid used in digestion."
+      ],
+      "narration": {
+        "standard": {
+          "en": "It removes your gallbladder, a small organ that stores digestive fluid.",
+          "hi": "इसमें पित्ताशय को निकाला जाता है, जो पाचक रस जमा करने वाला छोटा अंग है।",
+          "kn": "ಇದರಲ್ಲಿ ಪಿತ್ತರಸ ಸಂಗ್ರಹಿಸುವ ಸಣ್ಣ ಅಂಗವಾದ ಪಿತ್ತಕೋಶವನ್ನು ತೆಗೆಯಲಾಗುತ್ತದೆ."
+        }
+      },
+      "visual": "gallbladder"
+    },
+    {
+      "id": "preparation",
+      "title": {
+        "en": "Getting ready",
+        "hi": "तैयारी",
+        "kn": "ಸಿದ್ಧತೆ"
+      },
+      "approvedPoints": [
+        "The care team explains exactly how to prepare, including any instructions about food, drinks or medicines.",
+        "Patients should follow the instructions given specifically to them."
+      ],
+      "narration": {
+        "standard": {
+          "en": "Before your surgery, your care team will explain exactly how to prepare, including any instructions about food, drinks or medicines. Be sure to follow the instructions given specifically to you.",
+          "hi": "सर्जरी से पहले, आपकी देखभाल टीम आपको ठीक से बताएगी कि तैयारी कैसे करनी है, जिसमें खाने, पीने या दवाओं से जुड़े निर्देश भी शामिल हैं। खास आपके लिए दिए गए निर्देशों का पालन ज़रूर करें।",
+          "kn": "ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗೆ ಮೊದಲು, ಹೇಗೆ ಸಿದ್ಧರಾಗಬೇಕೆಂದು ನಿಮ್ಮ ಆರೈಕೆ ತಂಡ ನಿಖರವಾಗಿ ವಿವರಿಸುತ್ತದೆ; ಆಹಾರ, ಪಾನೀಯ ಅಥವಾ ಔಷಧಿಗಳ ಸೂಚನೆಗಳೂ ಇದರಲ್ಲಿ ಸೇರಿವೆ. ನಿಮಗೆಂದೇ ನೀಡಿದ ಸೂಚನೆಗಳನ್ನು ತಪ್ಪದೆ ಪಾಲಿಸಿ."
+        },
+        "short": {
+          "en": "Your care team will explain how to prepare, so please follow their instructions.",
+          "hi": "देखभाल टीम तैयारी के बारे में बताएगी। कृपया उनके निर्देश मानें।",
+          "kn": "ಹೇಗೆ ಸಿದ್ಧರಾಗಬೇಕೆಂದು ಆರೈಕೆ ತಂಡ ತಿಳಿಸುತ್ತದೆ. ಅವರ ಸೂಚನೆಗಳನ್ನು ಪಾಲಿಸಿ."
+        }
+      },
+      "verbatim": [
+        "standard"
+      ],
+      "visual": "preparation"
+    },
+    {
+      "id": "admission",
+      "title": {
+        "en": "Hospital admission",
+        "hi": "अस्पताल में भर्ती",
+        "kn": "ಆಸ್ಪತ್ರೆಗೆ ದಾಖಲಾತಿ"
+      },
+      "approvedPoints": [
+        "At admission, hospital staff confirm the patient's details."
+      ],
+      "narration": {
+        "standard": {
+          "en": "At admission, staff will confirm your details.",
+          "hi": "भर्ती के समय स्टाफ़ आपकी जानकारी जाँचेगा।",
+          "kn": "ದಾಖಲಾತಿ ವೇಳೆ ಸಿಬ್ಬಂದಿ ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಖಚಿತಪಡಿಸುತ್ತಾರೆ."
+        }
+      },
+      "visual": "admission"
+    },
+    {
+      "id": "pre_checks",
+      "title": {
+        "en": "Checks before surgery",
+        "hi": "सर्जरी से पहले जाँच",
+        "kn": "ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಗೆ ಮುನ್ನ ತಪಾಸಣೆ"
+      },
+      "approvedPoints": [
+        "Health checks are carried out before surgery."
+      ],
+      "narration": {
+        "standard": {
+          "en": "Health checks will follow.",
+          "hi": "इसके बाद सेहत की जाँच होगी।",
+          "kn": "ನಂತರ ಆರೋಗ್ಯ ತಪಾಸಣೆ ನಡೆಯುತ್ತದೆ."
+        }
+      },
+      "visual": "checks"
+    },
+    {
+      "id": "anaesthesia",
+      "title": {
+        "en": "Anaesthesia",
+        "hi": "एनेस्थीसिया",
+        "kn": "ಅರಿವಳಿಕೆ"
+      },
+      "approvedPoints": [
+        "An anaesthetist explains how the patient will be kept comfortable during surgery."
+      ],
+      "narration": {
+        "standard": {
+          "en": "An anaesthetist will explain how you will be kept comfortable.",
+          "hi": "एनेस्थीसिया विशेषज्ञ बताएँगे कि आपको आराम में कैसे रखा जाएगा।",
+          "kn": "ನಿಮ್ಮನ್ನು ಆರಾಮವಾಗಿಡುವ ವಿಧಾನವನ್ನು ಅರಿವಳಿಕೆ ತಜ್ಞರು ವಿವರಿಸುತ್ತಾರೆ."
+        }
+      },
+      "visual": "anaesthesia"
+    },
+    {
+      "id": "surgery",
+      "title": {
+        "en": "During surgery",
+        "hi": "सर्जरी के दौरान",
+        "kn": "ಶಸ್ತ್ರಚಿಕಿತ್ಸೆಯ ಸಮಯದಲ್ಲಿ"
+      },
+      "approvedPoints": [
+        "During surgery, the surgeon removes the gallbladder."
+      ],
+      "narration": {
+        "standard": {
+          "en": "In surgery, your surgeon will carefully remove the gallbladder.",
+          "hi": "सर्जरी में, सर्जन सावधानी से पित्ताशय निकालते हैं।",
+          "kn": "ಶಸ್ತ್ರಚಿಕಿತ್ಸಕರು ಎಚ್ಚರಿಕೆಯಿಂದ ಪಿತ್ತಕೋಶವನ್ನು ತೆಗೆಯುತ್ತಾರೆ."
+        },
+        "short": {
+          "en": "In surgery, your surgeon removes your gallbladder.",
+          "hi": "सर्जरी में, सर्जन आपका पित्ताशय निकालते हैं।",
+          "kn": "ಶಸ್ತ್ರಚಿಕಿತ್ಸಕರು ನಿಮ್ಮ ಪಿತ್ತಕೋಶವನ್ನು ತೆಗೆಯುತ್ತಾರೆ."
+        }
+      },
+      "visual": "gallbladder"
+    },
+    {
+      "id": "recovery",
+      "title": {
+        "en": "Recovery",
+        "hi": "रिकवरी",
+        "kn": "ಚೇತರಿಕೆ"
+      },
+      "approvedPoints": [
+        "After surgery, staff look after the patient and help with discomfort."
+      ],
+      "narration": {
+        "standard": {
+          "en": "Afterwards, staff will look after you and help with any discomfort.",
+          "hi": "बाद में स्टाफ़ आपका ध्यान रखेगा और तकलीफ़ में मदद करेगा।",
+          "kn": "ನಂತರ ಸಿಬ್ಬಂದಿ ನಿಮ್ಮನ್ನು ನೋಡಿಕೊಂಡು ಅಸ್ವಸ್ಥತೆ ಇದ್ದರೆ ಸಹಾಯ ಮಾಡುತ್ತಾರೆ."
+        },
+        "short": {
+          "en": "Afterwards, staff will look after you.",
+          "hi": "इसके बाद स्टाफ़ आपका ध्यान रखेगा।",
+          "kn": "ನಂತರ ಸಿಬ್ಬಂದಿ ನಿಮ್ಮನ್ನು ನೋಡಿಕೊಳ್ಳುತ್ತಾರೆ."
+        }
+      },
+      "visual": "recovery"
+    },
+    {
+      "id": "movement",
+      "title": {
+        "en": "Getting moving",
+        "hi": "चलना-फिरना",
+        "kn": "ಓಡಾಟ"
+      },
+      "approvedPoints": [
+        "Staff advise the patient on when to start moving after surgery."
+      ],
+      "narration": {
+        "standard": {
+          "en": "Staff will advise you when to start moving.",
+          "hi": "स्टाफ़ बताएगा कि चलना-फिरना कब शुरू करें।",
+          "kn": "ಯಾವಾಗ ಓಡಾಡಲು ಶುರುಮಾಡಬೇಕೆಂದು ಸಿಬ್ಬಂದಿ ತಿಳಿಸುತ್ತಾರೆ."
+        }
+      },
+      "visual": "movement"
+    },
+    {
+      "id": "wound_care",
+      "title": {
+        "en": "Wound care",
+        "hi": "घाव की देखभाल",
+        "kn": "ಗಾಯದ ಆರೈಕೆ"
+      },
+      "approvedPoints": [
+        "Patients are shown how to care for their wound."
+      ],
+      "narration": {
+        "standard": {
+          "en": "You will be shown how to care for your wound.",
+          "hi": "आपको घाव की देखभाल करना सिखाया जाएगा।",
+          "kn": "ಗಾಯದ ಆರೈಕೆ ಹೇಗೆಂದು ನಿಮಗೆ ತೋರಿಸಲಾಗುತ್ತದೆ."
+        }
+      },
+      "visual": "dressing"
+    },
+    {
+      "id": "follow_up",
+      "title": {
+        "en": "Follow-up visits",
+        "hi": "फ़ॉलो-अप",
+        "kn": "ಮರು ಭೇಟಿ"
+      },
+      "approvedPoints": [
+        "The care team explains the follow-up plan."
+      ],
+      "narration": {
+        "standard": {
+          "en": "Your team will explain your follow-up plan.",
+          "hi": "आपकी टीम आगे की जाँच की योजना समझाएगी।",
+          "kn": "ಮುಂದಿನ ಭೇಟಿಗಳ ಬಗ್ಗೆ ನಿಮ್ಮ ತಂಡ ವಿವರಿಸುತ್ತದೆ."
+        }
+      },
+      "visual": "followup"
+    }
+  ]
+}
